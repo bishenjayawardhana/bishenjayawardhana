@@ -1,0 +1,47 @@
+<svg width="300" height="175" viewBox="0 0 300 175" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+  <style>
+    .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+    .lang-name { font: 400 11px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; }
+  </style>
+  <rect x="0.5" y="0.5" rx="4.5" height="174" stroke="#e4e2e2" width="299" fill="#1a1b27" />
+  <g transform="translate(25, 35)">
+    <text x="0" y="0" class="header">Most Used Languages</text>
+  </g>
+  <g transform="translate(25, 55)">
+    <mask id="rect-mask">
+      <rect x="0" y="0" width="250" height="8" fill="white" rx="4"/>
+    </mask>
+        <rect mask="url(#rect-mask)" x="0.00" y="0" width="122.52" height="8" fill="#3178c6" />
+        <rect mask="url(#rect-mask)" x="122.52" y="0" width="64.83" height="8" fill="#70a5fd" />
+        <rect mask="url(#rect-mask)" x="187.35" y="0" width="22.85" height="8" fill="#e34c26" />
+        <rect mask="url(#rect-mask)" x="210.20" y="0" width="21.67" height="8" fill="#f1e05a" />
+        <rect mask="url(#rect-mask)" x="231.87" y="0" width="11.21" height="8" fill="#4F5D95" />
+        <rect mask="url(#rect-mask)" x="243.08" y="0" width="3.03" height="8" fill="#3572A5" />
+    <g transform="translate(0, 25)">
+      <g transform="translate(0, 0)">
+        <circle cx="5" cy="6" r="5" fill="#3178c6" />
+        <text x="15" y="10" class="lang-name">TypeScript 49.0%</text>
+      </g>
+      <g transform="translate(0, 25)">
+        <circle cx="5" cy="6" r="5" fill="#70a5fd" />
+        <text x="15" y="10" class="lang-name">Rust 25.9%</text>
+      </g>
+      <g transform="translate(0, 50)">
+        <circle cx="5" cy="6" r="5" fill="#e34c26" />
+        <text x="15" y="10" class="lang-name">HTML 9.1%</text>
+      </g>
+      <g transform="translate(130, 0)">
+        <circle cx="5" cy="6" r="5" fill="#f1e05a" />
+        <text x="15" y="10" class="lang-name">JavaScript 8.7%</text>
+      </g>
+      <g transform="translate(130, 25)">
+        <circle cx="5" cy="6" r="5" fill="#4F5D95" />
+        <text x="15" y="10" class="lang-name">PHP 4.5%</text>
+      </g>
+      <g transform="translate(130, 50)">
+        <circle cx="5" cy="6" r="5" fill="#3572A5" />
+        <text x="15" y="10" class="lang-name">Python 1.2%</text>
+      </g>
+    </g>
+  </g>
+</svg>
